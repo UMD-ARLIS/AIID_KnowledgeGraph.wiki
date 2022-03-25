@@ -10,7 +10,7 @@ Assumptions:
 1.	The [AIID](https://incidentdatabase.ai/?lang=en) (POC/Advisor: Sean McGregor) hosts and makes available existing AIID data for development and model training purposes ([code](https://github.com/responsible-ai-collaborative/aiid)); 
 2.	VSFS Students will utilize a taxonomy developed by Georgetown/CSET created for the AIID as a starting point;  
 3.	MITRE (POC/Advisor: Eric Bloedorn) and its [ATLAS](https://atlas.mitre.org/) team will provide assistance to VSFS interns in developing an ontology for the interns.
-4.	ARLIS and its partners (POC/Advisor: Joshua Poore) will provide [open-source](https://github.com/UMD-ARLIS/tika-document-ingest/tree/main) for document parsing, extraction, indexing, and transforming document indices into graph structures. 
+4.	ARLIS and its partners (POC/Advisor: Joshua Poore) will provide [open-source](https://github.com/UMD-ARLIS/tika-document-ingest/tree/main) capabilities for document parsing, extraction, indexing, and transforming document indices into graph structures. 
 5.	All VSFS interns have access to the relevant AI Ethics Framework to help with understanding core concepts related to AI Ethics. 
 
 Tasks:
