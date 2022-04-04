@@ -17,6 +17,21 @@ Tasks:
 
 In order to develop a knowledge graph from the AIID, the following tasks will need be performed:
 
+| Task | Description | Accountable |
+|---|---|---|
+| Data Collection | Logging URL | http://localhost:8000 |
+| NLP | Should UserALE.js start on page load | true |
+| Ontology Development | Delay between transmit checks | 5000 (ms) |
+| logCountThreshold | Minimum number of logs to send | 5 |
+| userId | User identifier | null |
+| sessionID | Session identifier | null |
+| version | Application version identifier | null |
+| logDetails | Toggle detailed logs (keys pressed and input/change values) | false |
+| resolution | Delay between instances of high frequency logs (mouseover, scroll, etc.) | 500 (ms) |
+| userFromParams | Query param in the page URL to fetch userId from | null |
+| toolName | Name of tool being logged | null |
+| authHeader | Authorization header to be passed to logging endpoint | null |
+
 1.	Additional Data Collection: VSFS interns will need to develop programmatic methods for collecting, filtering, and vetting additional data for the AIID
 
 2.	NLP/Extraction Methods Development: VSFS interns will need to develop programmatic methods to extract pertinent information from AIID-relevant documents to support the Ontology
