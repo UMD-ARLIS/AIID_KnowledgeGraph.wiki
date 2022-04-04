@@ -19,7 +19,7 @@ In order to develop a knowledge graph from the AIID, the following tasks will ne
 
 | Task | Description | Accountable | Advisors |
 |---|---|---|---|
-| Data Collection | identify requirements for and develop web scraping capabilities to augment the AIID corpus (with AIID) |  | AIID |
+| Data Collection | identify requirements for and develop web scraping capabilities to augment the AIID corpus (with AIID) | `mattyokan` | AIID |
 | NLP | identify requirements for and develop NLP extraction libraries | `SarahWelvaert`, `rachelngordon` | ARLIS |
 | Ontology Development | identify requirements for existing CSET Ontology and ATLAS framework (with MITRE) | `John`,`SarahWelvaert` | MITRE/ATLAS |
 | AIID Alignment | Identify user access, exploration, and interaction requirements (with AIID) | `SarahWelvaert` | AIID |
