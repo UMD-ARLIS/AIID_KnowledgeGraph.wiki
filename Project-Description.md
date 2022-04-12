@@ -28,7 +28,7 @@ In order to develop a knowledge graph from the AIID, the following tasks will ne
 
 | Task | Description | Entrance | Exit | Date |
 |---|---|---|---|---|
-| NLP: Extract Org Names from Docs | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
+| [NLP: Extract Org Names from Docs](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/wiki/NLP:-Extract-Org-Names-from-Docs) | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
 | Onto: Apply Subset of ATLAS onto to AIID | Impose subset of ATLAS ontology to AIID, query to see if we can't find the right organizations | AIID, NLTK, Atlas organization | Query demonstrating that we can discover the right AIID docus using AIID (not just CSET) | --- |
 
 
