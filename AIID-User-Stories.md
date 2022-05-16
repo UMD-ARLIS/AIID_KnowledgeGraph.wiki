@@ -17,7 +17,8 @@
 ## User Stories
 ### In order to facilitate Exploratory Search
 1. Increase discoverability through expanding tags.
-1. Enforce top-down structure.
+1. Enforce top-down structure of CSET onotology
 ### In order to facilitate Statistical Reasoning
 1. create base-rates, prior distributions
 ### In order to expand depth of information on Adversarial Attacks
+1. expand depth/width of CSET ontology
